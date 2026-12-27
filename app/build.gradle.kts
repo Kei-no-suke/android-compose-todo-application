@@ -72,7 +72,7 @@ dependencies {
     implementation("androidx.room:room-ktx:${room_version}")
 
     // ViewModel
-    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.11.1")
 
     // ViewModelScope
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7")
